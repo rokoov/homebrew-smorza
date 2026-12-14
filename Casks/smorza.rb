@@ -1,6 +1,6 @@
 cask "smorza" do
-  version "0.5.0"
-  sha256 "6709346ec893ecaa46beb5ea976347de728dbb89702ab673fb711a366aee0614"
+  version "0.5.1"
+  sha256 "96ce6b69a1f94089d40a23b34bfb06a12a382665e3b483b71286db916dbd8292"
 
   url "https://github.com/rokoov/smorza/releases/download/v#{version}/Smorza-#{version}.dmg"
   name "Smorza"
